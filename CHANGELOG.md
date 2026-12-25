@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.1.2](https://github.com/luminare-dev/lumen-pterodactyl-theme/compare/v0.1.1...v0.1.2) (2026-12-25)
+
+
+### Fixed
+
+* extension version 0.1.1, release PRs keep conf.yml current ([#10](https://github.com/luminare-dev/lumen-pterodactyl-theme/issues/10)) ([41b41e9](https://github.com/luminare-dev/lumen-pterodactyl-theme/commit/41b41e9e2901b8933db45151b8be40b6cf2a6414))
+
 ## [0.1.1](https://github.com/luminare-dev/lumen-pterodactyl-theme/compare/v0.1.0...v0.1.1) (2026-11-25)
 
 
