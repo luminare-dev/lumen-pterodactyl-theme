@@ -23,6 +23,9 @@
     { "type": "ci", "section": "CI", "hidden": true },
     { "type": "chore", "section": "Maintenance", "hidden": true }
   ],
+  "extra-files": [
+    { "type": "generic", "path": "extension/conf.yml" }
+  ],
   "packages": {
     ".": {}
   }
